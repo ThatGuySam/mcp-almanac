@@ -5,7 +5,7 @@ description: >-
   use when working on iOS and macOS projects.
 repoUrl: 'https://github.com/getsentry/MobileBuildMCP'
 verifications: []
-lastUpdated: '2026-11-29T05:41:14.379Z'
+lastUpdated: '2026-11-30T06:16:06.439Z'
 ogImage: ''
 ---
 
