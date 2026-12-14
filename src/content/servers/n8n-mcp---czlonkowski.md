@@ -5,7 +5,7 @@ description: >-
   n8n: debug, edit, validate, test and build workflows on any n8n instance
 repoUrl: 'https://github.com/czlonkowski/n8n-mcp'
 verifications: []
-lastUpdated: '2026-12-13T11:44:36.541Z'
+lastUpdated: '2026-12-14T12:30:54.742Z'
 ogImage: ''
 ---
 
