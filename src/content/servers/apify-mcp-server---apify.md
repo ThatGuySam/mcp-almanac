@@ -7,7 +7,7 @@ description: >-
   Store.
 repoUrl: 'https://github.com/apify/apify-mcp-server'
 verifications: []
-lastUpdated: '2026-12-17T04:42:14.318Z'
+lastUpdated: '2026-12-17T22:40:35.484Z'
 ogImage: ''
 ---
 
