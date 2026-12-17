@@ -30,7 +30,10 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: lts/*
+          # Node 26 before 26.15.1 has a critical JSON.parse bug (CVE-2026-143945).
+          # `lts/*` takes whichever 26.x the runner has cached, which was still
+          # 26.13.1 on 2026-12-17, so require the patched release or newer.
+          node-version: '>=26.15.1 <27'
           cache: 'pnpm'
       
       - name: Install dependencies
